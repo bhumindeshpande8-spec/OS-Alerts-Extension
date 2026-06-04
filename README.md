@@ -12,7 +12,6 @@ The Opportunity Alerts Chrome Extension solves this. It acts as an automated, in
 
 * **🔔 Smart Countdowns:** Get alerted exactly 21, 7, 3, and 1 day before an application closes.
 * **🚨 Live Updates:** If a program extends (or prepones) its deadline in our master database, you get notified instantly.
-* **🎵 Custom Audio:** Features a custom "Launchpad" notification sound.
 * **📴 Offline-First:** No internet? No problem. The UI instantly loads your saved preferences and dates from local storage.
 * **🛡️ Typo-Proof & Crash-Proof:** Built to ensure human errors in the database don't crash your browser.
 
