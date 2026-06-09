@@ -1,6 +1,6 @@
 # 🚀 Opportunity Alerts Chrome Extension
 
-**Never miss an open-source application deadline again.**
+**Never miss an open-source application deadline again!**
 
 Keeping track of deadlines for programs like Google Summer of Code, Outreachy, LFX, and MLH is overwhelming. Dates shift, deadlines get extended, and timezones cause confusion.
 
