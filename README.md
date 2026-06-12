@@ -25,7 +25,7 @@ Because this extension is currently in Beta and not yet on the Chrome Web Store,
 2.  **Extract the Folder:** Unzip the downloaded file somewhere on your computer (like your Documents folder).
 3.  **Open Chrome Extensions:** Open Chrome and type `chrome://extensions/` into the URL bar.
 4.  **Enable God Mode:** Turn on the **Developer mode** switch in the top right corner.
-5.  **Load the Extension:** Click the **Load unpacked** button in the top left corner, and select the folder you just unzipped.
+5.  **Load the Extension:** Click the **Load unpacked** button in the top left corner, and select the folder you just unzipped.   
 6.  **Pin It:** Click the puzzle piece icon in your Chrome toolbar, find the Rocket icon, and pin it!
 
 ---
