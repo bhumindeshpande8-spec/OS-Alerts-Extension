@@ -148,7 +148,7 @@ chrome.runtime.onInstalled.addListener(() => {
 });
 
 // Wake up every 12 hours (720 minutes) to check for updates
-chrome.alarms.create("dailySync", { periodInMinutes: 1 });
+chrome.alarms.create("dailySync", { periodInMinutes: 720 });
 
 chrome.alarms.onAlarm.addListener((alarm) => {
     if (alarm.name === "dailySync") {
