@@ -6,7 +6,7 @@
 2. Click the green **Code** button and select **Download ZIP**.
 3. Extract the ZIP file into a folder on your computer.
 
-## Option 2: Clone the repository
+## Option 2: Fork on your github OR Clone the repository
 
 ```bash
 git clone <repository-url>
