@@ -5,7 +5,7 @@
 Keeping track of deadlines for programs like Google Summer of Code, Outreachy, LFX, and MLH is overwhelming. Dates shift, deadlines get extended, and timezones cause confusion.
 
 The Opportunity Alerts Chrome Extension solves this. It acts as an automated, invisible assistant that syncs with our club's master database and sends you native desktop notifications before deadlines close or if a timeline changes.
-
+   
 ---
 
 ## ✨ Features
